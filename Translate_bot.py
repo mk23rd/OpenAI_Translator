@@ -1,8 +1,12 @@
 import telegram
-from telegram.ext import Updater, CommandHandler, MessageHandler, Filters 
+
 import googletrans
 from googletrans import Translator
-
+from telegram import name
+from telegram import Update
+from telegram.ext import filters
+from telegram.ext import Updater, CommandHandler, MessageHandler, filters, CallbackContext
+from telegram.ext import Updater, CommandHandler, MessageHandler, Filters, CallbackContext
 translator = Translator()
 
 user_preference = {}
@@ -74,8 +78,8 @@ def check_language(update,context):
       context.bot.send_message(chat_id = update.effective_chat.id, text = send_message)
 
 def main():
-  bot = telegram.Bot(token= token)
-  updater = Updater(token=token, use_context = True)
+  bot = telegram.Bot(token="6614576088:AAHWeKbr7Ch-SdYgJa0cOFx2XwKDUWTbqFk")
+  updater = Update (token="6614576088:AAHWeKbr7Ch-SdYgJa0cOFx2XwKDUWTbqFk", use_context = True)
   dispatcher = updater.dispatcher
   print('bot started')
   dispatcher.add_handler(CommandHandler("start", start, pass_args = True))
