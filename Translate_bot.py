@@ -78,8 +78,8 @@ def check_language(update,context):
       context.bot.send_message(chat_id = update.effective_chat.id, text = send_message)
 
 def main():
-  bot = telegram.Bot(token="6614576088:AAHWeKbr7Ch-SdYgJa0cOFx2XwKDUWTbqFk")
-  updater = Update (token="6614576088:AAHWeKbr7Ch-SdYgJa0cOFx2XwKDUWTbqFk", use_context = True)
+  bot = telegram.Bot(token="")
+  updater = Update (token="", use_context = True)
   dispatcher = updater.dispatcher
   print('bot started')
   dispatcher.add_handler(CommandHandler("start", start, pass_args = True))
